@@ -4,7 +4,7 @@
 fitxa; per canviar-hi res, canvia la fitxa i torna a executar
 `npm run verificacions`.
 
-*Generat el 22 de novembre del 2026 — 90 punts en 23 fitxes.*
+*Generat el 8 de desembre del 2026 — 111 punts en 26 fitxes.*
 
 Aquestes notes **no es publiquen**: ni a la pàgina del joc ni al catàleg.
 Quan un punt quedi comprovat, treu-lo del `verificar:` de la fitxa.
@@ -26,6 +26,18 @@ Quan un punt quedi comprovat, treu-lo del `verificar:` de la fitxa.
 - [ ] Durada: no s'ha trobat per al joc base (la segona part és de 40 min).
 - [ ] Expansions: n'hi ha almenys una amb títol en català (Gripau Caòtic, 2019). Confirmar que sigui expansió i no joc independent abans de llistar-la.
 - [ ] Dependència de l'idioma: posada com a mitjana sense haver vist les cartes.
+
+## Baralletres
+
+`src/content/jocs/baralletres.md` — <https://correjocs.cat/jocs/baralletres/>
+
+- [ ] Origen d'Oisín Martínez Ruiz: cap font no en diu la població. Si és dels Països Catalans, marcar-lo.
+- [ ] Origen de Maria Garí Valls: el diu el perfil de l'Asociación Ludo (l'Ametlla del Vallès) i el butlletí municipal de l'Ametlla diu que el joc s'hi va idear. Confirmar-ho amb ella.
+- [ ] Any de l'edició: hi havia prototips a la Festa Major de l'Ametlla de l'agost del 2024 i el 15/11/2024 l'Ajuntament en va lliurar exemplars a les escoles. Confirmar si la primera edició és del 2024.
+- [ ] Il·lustració: el web de FAIG Games diu que els dos autors ho fan tot, il·lustració inclosa. Confirmar qui il·lustra per omplir illustradors.
+- [ ] Jugadors, durada i edat: dades de la fitxa de l'Asociación Ludo, que encara el presenta com a prototip. Contrastar-les amb la capsa a la venda.
+- [ ] Components i modes de joc: el prototip de Ludo i l'anunci de venda de Wallapop donen recomptes de cartes diferents. Confirmar si la versió venuda manté els tres modes (infantil, festa i clàssic).
+- [ ] Botiga: l'editorial ven pel seu perfil de Wallapop, però no s'ha trobat l'enllaç de l'anunci de Baralletres.
 
 ## Barcelona
 
@@ -131,6 +143,17 @@ Quan un punt quedi comprovat, treu-lo del `verificar:` de la fitxa.
 - [ ] Dependència de l'idioma: posada com a baixa sense haver vist les cartes.
 - [ ] Disponibilitat actual: la Botiga de VilaWeb el té al catàleg.
 
+## PAM! Tomàquet
+
+`src/content/jocs/pam-tomaquet.md` — <https://correjocs.cat/jocs/pam-tomaquet/>
+
+- [ ] Origen d'Oisín Martínez Ruiz: cap font no en diu la població. Si és dels Països Catalans, marcar-lo.
+- [ ] Origen de Maria Garí Valls: el diu el perfil de l'Asociación Ludo (l'Ametlla del Vallès). Confirmar-ho amb ella.
+- [ ] Any de l'edició: cap font no el diu. La Taula Plana ja en va fer un tutorial abans del setembre del 2026.
+- [ ] Dependència de l'idioma: posada a cap perquè l'anunci de l'editorial diu que el joc no depèn de la llengua. Comprovar si les cartes porten els noms dels ingredients escrits.
+- [ ] Mecàniques: és un joc de rapidesa i reflexos (picar la pila), que no té terme al vocabulari. Decidir si s'hi afegeix o si encaixa a destresa.
+- [ ] Il·lustració: el web de FAIG Games diu que els dos autors ho fan tot, il·lustració inclosa. Confirmar qui il·lustra per omplir illustradors.
+
 ## Panda Spin
 
 `src/content/jocs/panda-spin.md` — <https://correjocs.cat/jocs/panda-spin/>
@@ -149,6 +172,19 @@ Quan un punt quedi comprovat, treu-lo del `verificar:` de la fitxa.
 - [ ] Editorial i any: una ressenya parla de Too Bad Games i 2025; la majoria de fonts, de Zacatrus i 2024.
 - [ ] Que la caixa porti el català: ho diuen una botiga (Mathom) i una ressenya; no s'ha vist la caixa.
 - [ ] Disponibilitat actual.
+
+## Peix al Cove
+
+`src/content/jocs/peix-al-cove.md` — <https://correjocs.cat/jocs/peix-al-cove/>
+
+- [ ] Origen d'Oisín Martínez Ruiz: cap font no en diu la població. Si és dels Països Catalans, marcar-lo.
+- [ ] Origen de Maria Garí Valls: el diu el perfil de l'Asociación Ludo (l'Ametlla del Vallès). Confirmar-ho amb ella.
+- [ ] Any de l'edició: La Taula Plana en va fer un sorteig l'octubre del 2025, així que ja era a la venda. Confirmar l'any.
+- [ ] Llengües: Ludo diu que el prototip era en català i que se n'havien provat traduccions al castellà i l'anglès. Confirmar si la capsa a la venda és només en català o multilingüe.
+- [ ] Dependència de l'idioma: posada a mitjana perquè el cap de confraria llegeix en veu alta cartes de jornada amb text. Revisar-ho amb el joc a la mà.
+- [ ] Jugadors, durada i edat: dades de la fitxa de l'Asociación Ludo, que el presenta com a prototip. La versió venuda té menys cartes (140 de pesca i 20 de jornada, segons Wallapop) que el prototip (180 i 30). Contrastar-ho amb la capsa.
+- [ ] Mecàniques: també és de col·lecció de sèries, que no és al vocabulari.
+- [ ] Il·lustració: el web de FAIG Games diu que els dos autors ho fan tot, il·lustració inclosa. Confirmar qui il·lustra per omplir illustradors.
 
 ## Ratzzia
 
